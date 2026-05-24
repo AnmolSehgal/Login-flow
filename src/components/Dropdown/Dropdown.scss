@@ -1,0 +1,25 @@
+@use "../../styles/variables" as *;
+
+.dropdown {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-sm;
+  border: 1px solid $input-border-color;
+  height: $input-height;
+  width: fit-content;
+  min-width: 93px;
+  border-radius: $input-border-radius;
+  padding: $spacing-sm;
+  color: $text-color-secondary;
+  &:focus-within {
+    outline: 1px solid $active-color;
+  }
+  &:hover {
+    outline: 1px solid $active-color;
+  }
+  &:disabled {
+    outline: 1px solid $input-border-color;
+  }
+}

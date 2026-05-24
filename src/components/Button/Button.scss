@@ -1,0 +1,49 @@
+@use "../../styles/variables" as *;
+
+$button-bg-primary: #0054fd;
+$button-bg-secondary: transparent;
+$button-bg-tertiary: transparent;
+
+$color-text-primary: #ffffff;
+$text-color-secondary: $button-bg-primary;
+$color-text-tertiary: $button-bg-primary;
+
+$border-color-secondary: #d9e0e6;
+
+.button {
+  width: fit-content;
+  min-width: 250px;
+  opacity: 1;
+  border-radius: 38px;
+  padding: 16px 32px;
+  gap: 10px;
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  &:hover {
+    opacity: 0.75;
+  }
+}
+
+.button[data-variant="primary"] {
+  background-color: $button-bg-primary;
+  color: $color-text-primary;
+}
+.button[data-variant="secondary"] {
+  background-color: $button-bg-secondary;
+  border: 2px solid $border-color-secondary;
+  color: $active-color;
+
+  &:hover {
+    border: 2px solid $active-color;
+  }
+}
+.button[data-variant="tertiary"] {
+  background-color: $button-bg-tertiary;
+  color: $color-text-tertiary;
+}

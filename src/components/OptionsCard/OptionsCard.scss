@@ -1,0 +1,60 @@
+@use "../../styles/variables" as *;
+$selected-color: #007bff;
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.option-card {
+  appearance: none;
+  font: inherit;
+  text-align: left;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  min-height: $input-height;
+  gap: $spacing-sm;
+  padding: 24px $spacing-xl;
+  border-radius: $radius-md;
+  background-color: $color-bg;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid $border-color-secondary;
+  width: fit-content;
+  min-width: 200px;
+  box-shadow: 0px 4px 8px 0px #bccbdb4d;
+  min-width: 516px;
+  &:hover {
+    opacity: 0.75;
+  }
+}
+
+.option-card[data-selected="true"]:hover {
+  border: 1px solid $selected-color;
+  opacity: 0.5;
+}
+
+.option-card[data-selected="true"] {
+  border: 1px solid $selected-color;
+  &,
+  .option-card__icon,
+  .option-card__title {
+    color: $selected-color;
+  }
+}
+
+.option-card__content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-lg;
+}
+
+.option-card__selected {
+  height: 28px;
+}

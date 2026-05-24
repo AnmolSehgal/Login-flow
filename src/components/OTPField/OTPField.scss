@@ -1,0 +1,43 @@
+@use "../../styles/variables" as *;
+.otp-field-container {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+  width: fit-content;
+}
+
+.otp-field-container__label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  color: $text-color-secondary;
+}
+
+.otp-field {
+  display: flex;
+  flex-direction: row;
+  gap: calc(calc($spacing-lg * 2) + $spacing-sm);
+}
+.otp-field-container__error-message {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  color: $text-color-error;
+}
+.otp-field-container__error-message[data-invalid="true"] {
+  color: $text-color-error;
+}
+.otp-field > input {
+  box-sizing: border-box;
+  border: 1px solid $input-border-color;
+  height: 70px;
+  width: 70px;
+  border-radius: $input-border-radius;
+  padding: $spacing-sm;
+  flex-grow: 0;
+  text-align: center;
+}

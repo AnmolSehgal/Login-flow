@@ -1,0 +1,70 @@
+@use "../../styles/variables" as *;
+
+// use similar kind of styling as password field
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-12;
+  width: 100%;
+
+  .required-asterisk {
+    color: $required-asterisk-color;
+  }
+}
+.input-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-sm;
+  border: 1px solid $input-border-color;
+  height: $input-height;
+  width: fit-content;
+  border-radius: $input-border-radius;
+  padding: $spacing-sm;
+  flex-grow: 1;
+
+  &:focus-within {
+    outline: 1px solid $active-color;
+  }
+  &:hover {
+    outline: 1px solid $active-color;
+  }
+  &:disabled {
+    outline: 1px solid $input-border-color;
+  }
+  width: 100%;
+}
+
+.input-container input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: $spacing-sm;
+  border-radius: 0;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  font-size: 16px;
+  color: $text-color-secondary;
+}
+
+.input[data-invalid="true"] {
+  border: 1px solid $text-color-error;
+}
+.error-message {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  height: 16px;
+  margin-left: $spacing-sm;
+  color: $text-color-error;
+}
+.helper-text {
+  color: $text-color-secondary;
+}
+.helper-text[data-input-value-invalid="true"] {
+  color: $text-color-error;
+}

@@ -1,0 +1,46 @@
+@use "../../../../styles/variables" as *;
+
+$card-background-color: #f5f5f5;
+$text-color-label: #717680;
+$text-color-value: #181d27;
+
+.user-info-card {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+  padding: $spacing-lg;
+  border: 1px solid transparent;
+  border-radius: $spacing-lg;
+  background-color: $card-background-color;
+  width: 431px;
+}
+
+.user-info-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.user-info-card__content__item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-sm;
+}
+
+.user-info-card__content__item__label {
+  font-size: 14px;
+  line-height: 100%;
+  font-weight: 400;
+  font-family: "Open Sans", sans-serif;
+  font-style: normal;
+  color: $text-color-primary;
+}
+
+.user-info-card__content__item__value {
+  font-size: 14px;
+  line-height: 100%;
+  font-weight: 500;
+  color: $text-color-primary;
+}

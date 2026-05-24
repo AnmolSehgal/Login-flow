@@ -1,0 +1,33 @@
+$color-bg: #ffffff;
+$active-color: #007bff;
+
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+$spacing-12: calc($spacing-sm + $spacing-xs);
+
+$layout-background-color: #f6f7f9;
+
+$input-border-color: #729cf0;
+
+$text-color-primary: #3f3e3f;
+$text-color-error: #ff0000;
+$text-color-secondary: #8292a1;
+$text-color-placeholder: #d9e0e6;
+$text-text-color-error: $text-color-error;
+$required-asterisk-color: #ff7c52;
+
+$radius-xs: 4px;
+$radius-sm: 8px;
+$radius-md: 16px;
+$radius-lg: 24px;
+
+$input-height: 78px;
+$input-border-radius: calc($radius-sm + $radius-xs);
+
+$body-color-text: #132c4a;
+
+$border-color-secondary: #d9e0e6;

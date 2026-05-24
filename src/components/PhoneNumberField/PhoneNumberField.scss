@@ -1,0 +1,19 @@
+@use "../../styles/variables" as *;
+
+.phone-number-field {
+  display: flex;
+  flex-direction: column;
+  gap: calc($spacing-xs + 2px);
+}
+
+.phone-number-field__input-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: $spacing-sm;
+  width: 100%;
+}
+.phone-number-field__input-field > .input-container {
+  padding-left: calc(calc($spacing-xl + $spacing-md) - 2px);
+}

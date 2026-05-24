@@ -1,0 +1,14 @@
+@use "../../../styles/variables" as *;
+
+.account-type_title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 143%;
+  letter-spacing: -0.36px;
+  color: $body-color-text;
+}
+
+.account-type_title span {
+  font-weight: 500;
+}

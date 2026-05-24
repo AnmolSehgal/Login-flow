@@ -1,0 +1,49 @@
+@use "../../../styles/variables" as *;
+
+.login-layout {
+  min-height: 100vh;
+  display: flex;
+  background: url("/login_layout_background.png") center / cover no-repeat;
+  background-color: $layout-background-color;
+  padding: 32px 16px;
+  gap: $spacing-md;
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  gap: $spacing-lg;
+  flex: 1;
+  min-width: 0;
+  padding: $spacing-lg $spacing-lg $spacing-lg 48px;
+}
+
+.hero-section__content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: $spacing-sm;
+}
+
+.hero-section__image {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.hero-section__image > img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+}
+
+.login-layout__content {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+}

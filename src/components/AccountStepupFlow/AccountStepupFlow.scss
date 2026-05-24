@@ -1,0 +1,27 @@
+@use "../../styles/variables" as *;
+
+.account-stepup-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 708px;
+  max-width: 100%;
+}
+.account-stepup-flow__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: calc(100vh - 74px);
+
+  background-color: $color-bg;
+  padding: $spacing-xl;
+  box-shadow: -16px 4px 35px 0px #00000008;
+  z-index: 10px;
+  border-radius: 16px;
+}
+.account-stepup-flow__progress-bar {
+  margin: 0px $spacing-md;
+}
+.account-stepup-flow__progress-bar > .progress-bar-hidden {
+  opacity: 0;
+}
